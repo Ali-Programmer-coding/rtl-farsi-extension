@@ -1,0 +1,46 @@
+/* RTL Farsi Extension - متن‌محور */
+html.rtl-forced p,
+html.rtl-forced h1, html.rtl-forced h2, html.rtl-forced h3,
+html.rtl-forced h4, html.rtl-forced h5, html.rtl-forced h6,
+html.rtl-forced li,
+html.rtl-forced td, html.rtl-forced th,
+html.rtl-forced span,
+html.rtl-forced a,
+html.rtl-forced label,
+html.rtl-forced button,
+html.rtl-forced figcaption,
+html.rtl-forced blockquote,
+html.rtl-forced dt, html.rtl-forced dd,
+html.rtl-forced caption,
+html.rtl-forced legend,
+html.rtl-forced summary,
+html.rtl-forced details {
+  text-align: right !important;
+  direction: rtl !important;
+  unicode-bidi: embed !important;
+}
+
+/* فیلدهای ورودی */
+html.rtl-forced input[type="text"],
+html.rtl-forced input[type="search"],
+html.rtl-forced input:not([type]),
+html.rtl-forced textarea {
+  text-align: right !important;
+  direction: rtl !important;
+}
+
+/* کدها و پیش‌فرض‌ها راست چین نشن */
+html.rtl-forced pre,
+html.rtl-forced code,
+html.rtl-forced kbd,
+html.rtl-forced samp,
+html.rtl-forced var {
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+/* متن انتخابی */
+html.rtl-forced ::selection {
+  background: #4fc3f7;
+  color: #000;
+}

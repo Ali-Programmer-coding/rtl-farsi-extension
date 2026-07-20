@@ -1,0 +1,61 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  width: 340px;
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  background: #1a1a2e;
+  color: #e0e0e0;
+  direction: rtl;
+}
+.container { padding: 16px; }
+header { text-align: center; margin-bottom: 16px; border-bottom: 1px solid #333; padding-bottom: 12px; }
+header h1 { font-size: 20px; color: #00897B; margin-bottom: 4px; }
+.subtitle { font-size: 12px; color: #888; }
+.toggle-section { margin-bottom: 14px; }
+.switch-label { display: flex; justify-content: space-between; align-items: center; font-size: 14px; }
+.switch { position: relative; display: inline-block; width: 48px; height: 26px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider {
+  position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0;
+  background: #444; border-radius: 26px; transition: 0.3s;
+}
+.slider:before {
+  position: absolute; content: ""; height: 20px; width: 20px;
+  right: 3px; bottom: 3px; background: white; border-radius: 50%; transition: 0.3s;
+}
+input:checked + .slider { background: #00897B; }
+input:checked + .slider:before { transform: translateX(-22px); }
+.status-section {
+  background: #16213e; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px;
+}
+.status-indicator { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.dot {
+  width: 10px; height: 10px; border-radius: 50%; background: #666; display: inline-block;
+}
+.dot.active { background: #00897B; box-shadow: 0 0 6px #00897B; }
+.dot.inactive { background: #f44336; box-shadow: 0 0 6px #f44336; }
+.current-domain { font-size: 11px; color: #888; margin-top: 4px; direction: ltr; text-align: left; }
+.whitelist-section { margin-top: 12px; }
+.whitelist-section h2 { font-size: 13px; color: #aaa; margin-bottom: 8px; border-bottom: 1px solid #333; padding-bottom: 6px; }
+.input-row { display: flex; gap: 6px; margin-bottom: 8px; }
+.input-row input {
+  flex: 1; padding: 7px 10px; border: 1px solid #333; border-radius: 6px;
+  background: #0f3460; color: #e0e0e0; font-size: 12px; direction: ltr; text-align: left;
+}
+.input-row input::placeholder { color: #666; }
+.btn {
+  padding: 7px 12px; border: none; border-radius: 6px; cursor: pointer; font-size: 12px;
+  color: white; transition: 0.2s;
+}
+.btn-add { background: #00897B; }
+.btn-add:hover { background: #00695C; }
+.btn-remove { background: #c62828; font-size: 11px; padding: 4px 8px; }
+.btn-remove:hover { background: #b71c1c; }
+#whitelistList {
+  list-style: none; max-height: 120px; overflow-y: auto;
+}
+#whitelistList li {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 5px 8px; background: #16213e; border-radius: 4px; margin-bottom: 4px;
+  font-size: 12px; direction: ltr; text-align: left;
+}
+footer { text-align: center; margin-top: 14px; font-size: 11px; color: #555; }

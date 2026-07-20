@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RTL فارسی</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1> rtl فارسی </h1>
+      <p class="subtitle">اکستنشن راست‌چین خودکار</p>
+    </header>
+
+    <div class="toggle-section">
+      <label class="switch-label">
+        <span>فعال‌سازی RTL</span>
+        <label class="switch">
+          <input type="checkbox" id="toggleRTL" checked>
+          <span class="slider"></span>
+        </label>
+      </label>
+    </div>
+
+    <div class="status-section">
+      <div class="status-indicator" id="statusIndicator">
+        <span class="dot active"></span>
+        <span id="statusText">فعال</span>
+      </div>
+      <div class="current-domain" id="currentDomain"></div>
+    </div>
+
+    <div class="whitelist-section">
+      <h2>لیست سفید (بدون RTL)</h2>
+      <div class="input-row">
+        <input type="text" id="whitelistInput" placeholder="دامنه سایت... مثال: google.com">
+        <button id="addWhitelist" class="btn btn-add">افزودن</button>
+      </div>
+      <ul id="whitelistList"></ul>
+    </div>
+
+    <footer>
+      <p>نسخه ۱.۰.۰</p>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
